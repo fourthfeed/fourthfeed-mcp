@@ -3,12 +3,28 @@
   "name": "com.fourthfeed/fourthfeed",
   "title": "Fourth Feed",
   "description": "Search AI video tools: prices, free credits, traffic and agent-readiness.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://fourthfeed.com/about",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://fourthfeed.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://fourthfeed.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://fourthfeed.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "repository": {
